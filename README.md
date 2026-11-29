@@ -26,7 +26,7 @@ Note: A separate 5V regulator (such as a buck converter) could be used for the s
 
 ## Source code: 
 
-[code.ino](code.ink)
+[code.ino](code.ino)
 
 
 ## Wiring-Diagram:
